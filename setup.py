@@ -22,7 +22,7 @@ setuptools.setup(
     python_requires='>=3.11',
     install_requires=[
         'gunicorn==22.0.0',
-        'Flask==2.2.5',
+        'Flask==3.1.3',
         'werkzeug==3.1.9',
         'pillow==13.0.0',
         'ggame==1.1.3',
